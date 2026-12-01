@@ -966,5 +966,38 @@
     "hinge_lbs": 962,
     "sol_w": 50,
     "date": "2026-11-30"
+  },
+  {
+    "gate_name": "Ghost Controls Gate Opener Parts",
+    "slug": "ghost-controls-gate-opener-parts-actuator-solar-calculator",
+    "title": "Ghost Controls Gate Opener Parts Actuator Capacity, Wind-Load & Solar Calculator (2026)",
+    "description": "Calculate exact gate opener capacity (850 lb actuator rating for 16 ft / 450 lb gate), 30-MPH wind drag (+78 lbs), 900-lb hinge thrust, and 30W solar/50Ah battery sizing for Ghost Controls Gate Opener Parts.",
+    "len_ft": 16,
+    "eff_lbs": 850,
+    "hinge_lbs": 900,
+    "sol_w": 30,
+    "date": "2026-12-01"
+  },
+  {
+    "gate_name": "Mighty Mule Gate Opener Remote Programming",
+    "slug": "mighty-mule-gate-opener-remote-programming-actuator-solar-calculator",
+    "title": "Mighty Mule Gate Opener Remote Programming Actuator Capacity, Wind-Load & Solar Calculator (2026)",
+    "description": "Calculate exact gate opener capacity (850 lb actuator rating for 16 ft / 450 lb gate), 30-MPH wind drag (+78 lbs), 900-lb hinge thrust, and 30W solar/50Ah battery sizing for Mighty Mule Gate Opener Remote Programming.",
+    "len_ft": 16,
+    "eff_lbs": 850,
+    "hinge_lbs": 900,
+    "sol_w": 30,
+    "date": "2026-12-01"
+  },
+  {
+    "gate_name": "16-Ft Farm Tube Cattle Gate (200 Lb) (Off-Grid Solar Kit)",
+    "slug": "16-ft-farm-tube-cattle-gate-200-lb-off-grid-solar-kit-actuator-solar-calculator",
+    "title": "16-Ft Farm Tube Cattle Gate (200 Lb) (Off-Grid Solar Kit) Actuator Capacity, Wind-Load & Solar Calculator (2026)",
+    "description": "Calculate exact gate opener capacity (550 lb actuator rating for 16 ft / 200 lb gate), 30-MPH wind drag (+39 lbs), 400-lb hinge thrust, and 50W solar/60Ah battery sizing for 16-Ft Farm Tube Cattle Gate (200 Lb) (Off-Grid Solar Kit).",
+    "len_ft": 16,
+    "eff_lbs": 550,
+    "hinge_lbs": 400,
+    "sol_w": 50,
+    "date": "2026-12-01"
   }
 ]
