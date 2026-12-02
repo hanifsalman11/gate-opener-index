@@ -999,5 +999,16 @@
     "hinge_lbs": 400,
     "sol_w": 50,
     "date": "2026-12-01"
+  },
+  {
+    "gate_name": "16-Ft Farm Tube Cattle Gate (200 Lb) (120V AC Low-Voltage Wire Setup)",
+    "slug": "16-ft-farm-tube-cattle-gate-200-lb-120v-ac-low-voltage-wire-setup-actuator-solar-calculator",
+    "title": "16-Ft Farm Tube Cattle Gate (200 Lb) (120V AC Low-Voltage Wire Setup) Actuator Capacity, Wind-Load & Solar Calculator (2026)",
+    "description": "Calculate exact gate opener capacity (550 lb actuator rating for 16 ft / 200 lb gate), 30-MPH wind drag (+39 lbs), 400-lb hinge thrust, and 50W solar/60Ah battery sizing for 16-Ft Farm Tube Cattle Gate (200 Lb) (120V AC Low-Voltage Wire Setup).",
+    "len_ft": 16,
+    "eff_lbs": 550,
+    "hinge_lbs": 400,
+    "sol_w": 50,
+    "date": "2026-12-02"
   }
 ]
