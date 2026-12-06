@@ -1065,5 +1065,16 @@
     "hinge_lbs": 1100,
     "sol_w": 50,
     "date": "2026-12-05"
+  },
+  {
+    "gate_name": "16-Ft Solid Wood / Metal Privacy Gate (550 Lb) (120V AC Low-Voltage Wire Setup)",
+    "slug": "16-ft-solid-wood-metal-privacy-gate-550-lb-120v-ac-low-voltage-wire-setup-actuator-solar-calculator",
+    "title": "16-Ft Solid Wood / Metal Privacy Gate (550 Lb) (120V AC Low-Voltage Wire Setup) Actuator Capacity, Wind-Load & Solar Calculator (2026)",
+    "description": "Calculate exact gate opener capacity (1,400 lb actuator rating for 16 ft / 550 lb gate), 30-MPH wind drag (+247 lbs), 1100-lb hinge thrust, and 50W solar/60Ah battery sizing for 16-Ft Solid Wood / Metal Privacy Gate (550 Lb) (120V AC Low-Voltage Wire Setup).",
+    "len_ft": 16,
+    "eff_lbs": 1400,
+    "hinge_lbs": 1100,
+    "sol_w": 50,
+    "date": "2026-12-06"
   }
 ]
