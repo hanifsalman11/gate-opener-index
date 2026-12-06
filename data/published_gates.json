@@ -1076,5 +1076,16 @@
     "hinge_lbs": 1100,
     "sol_w": 50,
     "date": "2026-12-06"
+  },
+  {
+    "gate_name": "18-Ft Farm Tube Cattle Gate (200 Lb) (Off-Grid Solar Kit)",
+    "slug": "18-ft-farm-tube-cattle-gate-200-lb-off-grid-solar-kit-actuator-solar-calculator",
+    "title": "18-Ft Farm Tube Cattle Gate (200 Lb) (Off-Grid Solar Kit) Actuator Capacity, Wind-Load & Solar Calculator (2026)",
+    "description": "Calculate exact gate opener capacity (550 lb actuator rating for 18 ft / 200 lb gate), 30-MPH wind drag (+44 lbs), 450-lb hinge thrust, and 50W solar/60Ah battery sizing for 18-Ft Farm Tube Cattle Gate (200 Lb) (Off-Grid Solar Kit).",
+    "len_ft": 18,
+    "eff_lbs": 550,
+    "hinge_lbs": 450,
+    "sol_w": 50,
+    "date": "2026-12-06"
   }
 ]
