@@ -1120,5 +1120,16 @@
     "hinge_lbs": 1125,
     "sol_w": 50,
     "date": "2026-12-08"
+  },
+  {
+    "gate_name": "18-Ft Wood & Steel Frame Gate (650 Lb) (Off-Grid Solar Kit)",
+    "slug": "18-ft-wood-steel-frame-gate-650-lb-off-grid-solar-kit-actuator-solar-calculator",
+    "title": "18-Ft Wood & Steel Frame Gate (650 Lb) (Off-Grid Solar Kit) Actuator Capacity, Wind-Load & Solar Calculator (2026)",
+    "description": "Calculate exact gate opener capacity (1,580 lb actuator rating for 18 ft / 650 lb gate), 30-MPH wind drag (+190 lbs), 1462-lb hinge thrust, and 50W solar/60Ah battery sizing for 18-Ft Wood & Steel Frame Gate (650 Lb) (Off-Grid Solar Kit).",
+    "len_ft": 18,
+    "eff_lbs": 1580,
+    "hinge_lbs": 1462,
+    "sol_w": 50,
+    "date": "2026-12-09"
   }
 ]
