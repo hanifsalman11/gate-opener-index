@@ -1186,5 +1186,16 @@
     "hinge_lbs": 500,
     "sol_w": 50,
     "date": "2026-12-12"
+  },
+  {
+    "gate_name": "20-Ft Ornamental Wrought Iron Gate (500 Lb) (Off-Grid Solar Kit)",
+    "slug": "20-ft-ornamental-wrought-iron-gate-500-lb-off-grid-solar-kit-actuator-solar-calculator",
+    "title": "20-Ft Ornamental Wrought Iron Gate (500 Lb) (Off-Grid Solar Kit) Actuator Capacity, Wind-Load & Solar Calculator (2026)",
+    "description": "Calculate exact gate opener capacity (1,110 lb actuator rating for 20 ft / 500 lb gate), 30-MPH wind drag (+114 lbs), 1250-lb hinge thrust, and 50W solar/60Ah battery sizing for 20-Ft Ornamental Wrought Iron Gate (500 Lb) (Off-Grid Solar Kit).",
+    "len_ft": 20,
+    "eff_lbs": 1110,
+    "hinge_lbs": 1250,
+    "sol_w": 50,
+    "date": "2026-12-13"
   }
 ]
