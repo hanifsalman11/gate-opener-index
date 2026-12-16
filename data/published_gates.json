@@ -1230,5 +1230,16 @@
     "hinge_lbs": 1625,
     "sol_w": 50,
     "date": "2026-12-16"
+  },
+  {
+    "gate_name": "20-Ft Solid Wood / Metal Privacy Gate (550 Lb) (Off-Grid Solar Kit)",
+    "slug": "20-ft-solid-wood-metal-privacy-gate-550-lb-off-grid-solar-kit-actuator-solar-calculator",
+    "title": "20-Ft Solid Wood / Metal Privacy Gate (550 Lb) (Off-Grid Solar Kit) Actuator Capacity, Wind-Load & Solar Calculator (2026)",
+    "description": "Calculate exact gate opener capacity (1,740 lb actuator rating for 20 ft / 550 lb gate), 30-MPH wind drag (+308 lbs), 1375-lb hinge thrust, and 50W solar/60Ah battery sizing for 20-Ft Solid Wood / Metal Privacy Gate (550 Lb) (Off-Grid Solar Kit).",
+    "len_ft": 20,
+    "eff_lbs": 1740,
+    "hinge_lbs": 1375,
+    "sol_w": 50,
+    "date": "2026-12-16"
   }
 ]
